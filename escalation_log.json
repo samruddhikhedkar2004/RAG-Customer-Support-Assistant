@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "timestamp": "2026-04-22 17:02:13",
+    "query": "how long does delivery take?",
+    "reason": "Low confidence answer \u2014 query may be outside FAQ scope",
+    "status": "pending",
+    "handled_by": null,
+    "resolution": null
+  },
+  {
+    "id": 2,
+    "timestamp": "2026-04-22 17:02:51",
+    "query": "how do i track my order",
+    "reason": "Low confidence answer \u2014 query may be outside FAQ scope",
+    "status": "pending",
+    "handled_by": null,
+    "resolution": null
+  },
+  {
+    "id": 3,
+    "timestamp": "2026-04-22 17:12:14",
+    "query": "whats the meaning of life",
+    "reason": "Low confidence answer \u2014 query may be outside FAQ scope",
+    "status": "pending",
+    "handled_by": null,
+    "resolution": null
+  },
+  {
+    "id": 4,
+    "timestamp": "2026-04-23 11:20:31",
+    "query": "where is your office located",
+    "reason": "Low confidence answer \u2014 query may be outside FAQ scope",
+    "status": "pending",
+    "handled_by": null,
+    "resolution": null
+  },
+  {
+    "id": 5,
+    "timestamp": "2026-04-23 11:33:14",
+    "query": "clear",
+    "reason": "Low confidence answer \u2014 query may be outside FAQ scope",
+    "status": "pending",
+    "handled_by": null,
+    "resolution": null
+  },
+  {
+    "id": 6,
+    "timestamp": "2026-04-23 11:39:30",
+    "query": "where is your office",
+    "reason": "Low confidence answer \u2014 query may be outside FAQ scope",
+    "status": "pending",
+    "handled_by": null,
+    "resolution": null
+  },
+  {
+    "id": 7,
+    "timestamp": "2026-04-23 12:00:44",
+    "query": "where is your office",
+    "reason": "Low confidence answer \u2014 query may be outside FAQ scope",
+    "status": "pending",
+    "handled_by": null,
+    "resolution": null
+  },
+  {
+    "id": 8,
+    "timestamp": "2026-04-23 12:19:35",
+    "query": "what is the meaning of life",
+    "reason": "Low confidence answer \u2014 query may be outside FAQ scope",
+    "status": "pending",
+    "handled_by": null,
+    "resolution": null
+  }
+]
