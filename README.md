@@ -20,7 +20,7 @@ This project is a Retrieval-Augmented Generation (RAG) based customer support sy
 - Groq API
 
 ## 📂 Project Structure
-
+```
 RAG_System_Project/
 ├── ingest.py
 ├── rag_pipeline.py
@@ -28,7 +28,8 @@ RAG_System_Project/
 ├── hitl.py
 ├── faq.pdf
 ├── main.py
-
+```
+---
 
 ## ▶️ How to Run
 
@@ -63,9 +64,11 @@ Place your FAQ document in the project folder and name it:
    python main.py
    ```
 On first run, the system will automatically ingest the PDF and build the knowledge base.
+
 ---
    
 ## 🔀 LangGraph Workflow
+```
 
 [START]
    ↓
@@ -82,6 +85,7 @@ On first run, the system will automatically ingest the PDF and build the knowled
 (Return answer)         (Log query + Notify human)
    ↓                      ↓
 [END]                  [END]
+```
 ---
 
 ## 👤 HITL Escalation
